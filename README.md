@@ -55,7 +55,7 @@ sudo dnf install -y tailscale gum jq
 
 ```bash
 mkdir -p ~/.local/bin
-curl -fsSL https://raw.githubusercontent.com/<YOUR_GITHUB_USERNAME>/tailgum/main/tailgum -o ~/.local/bin/tailgum
+curl -fsSL https://raw.githubusercontent.com/xNeter/Tailgum/main/tailgum.sh -o ~/.local/bin/tailgum
 ```
 
 2. Make the script executable:
